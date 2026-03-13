@@ -1,0 +1,7 @@
+REVIEWS: ProductName,poster,postUser,ratingInStars,dateUpdated,content
+giant teddy,Anusha Ghosh,asiatic,2.3,05/17/2024,gewhgjrth
+giant teddy,Anusha Ghosh,asiatic,3.5,05/17/2024,nice giant tededy lolfkwgjhewrth
+porcelain teacup,Anusha Ghosh,asiatic,2.0,06/04/2024 (edited: 06/04/2024),nevermind its not that great
+ice penguin,Anusha Ghosh,asiatic,5.0, amazing,03/17/2025
+blue ceramic vase,Anusha Ghosh,asiatic,2.0, broke asap tf,03/17/2025
+golden necklace,Anusha Ghosh,asiatic,1.0, cheap asf,03/17/2025

@@ -1,0 +1,7 @@
+User: John Doe, Payment Info: visa, itsamemario, Order Date: 2024-06-09, Delivery Date: 2024-07-04, Delivery Address: ur moms house, Items:
+ - blue ceramic vase ($27.94),
+---
+
+User: John Doe, Payment Info: visa, joemammmager, Order Date: 2024-06-09, Delivery Date: 2024-07-09, Delivery Address: 1, 10, ontario, canada, m8m234, Items:
+ - porcelain teacup ($7.99),
+---

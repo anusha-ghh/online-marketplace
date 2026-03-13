@@ -1,0 +1,6 @@
+asiatic,Anusha Ghosh,password123,bob@gmail.com
+cookie123,Joan Sara Anish,@password47,joansara@gmail.com
+y=mx-b,Emily Chen,password,emily123@gmail.com
+triangle,Aashirya Sharma,password,aashirya47@gmail.com
+waterbottle,Jokery,Joker,jokery@gmail.com
+ColourPencil,Red,pencil1234,sqaur@gmail.com

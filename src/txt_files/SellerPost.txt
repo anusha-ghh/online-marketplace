@@ -1,0 +1,4 @@
+vasesForAll,05/17/2024,blue ceramic vase,ok! were officially out of stock.  // Original Date: 05/17/2024, Edit Date: 06/04/2024
+vasesForAll,05/23/2024,blue ceramic vase,sorry! hate to disappoint. we are now out.
+vasesForAll,06/04/2024,porcelain teacup,garbage
+vasesForAll,06/04/2024,blue ceramic vase,ok great

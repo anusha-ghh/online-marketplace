@@ -1,0 +1,4 @@
+VasesForAll,passwords,name,email,bioLine,0,0
+fluffyFriends,lalal,name,seller@gmail.com,Here to Serve,0,0
+jewelryGalore,123jewel56,SellerAmazing,amazing@gmail.com,Here to shine,0,0
+cozyForever,pass,fullname,gmail.com,Hey cozies,0,0

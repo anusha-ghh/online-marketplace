@@ -1,0 +1,12 @@
+vasesForAll,11A1,blue ceramic vase
+vasesForAll,11A2,porcelain teacup
+fluffyFriends,11A3,giant teddy
+fluffyFriends,11A4,ice penguin
+jewelryGalore,11A5,faux diamond earring
+jewelryGalore,11A6,golden necklace
+jewelryGalore,11A7,rose gold bracelet
+cozyForever,11A8,christmas socks
+cozyForever,11A9,heavy duty winter gloves
+cozyForever,11B1,panda scarf
+cozyForever,11B2,blue knitted hat
+cozyForever,11B3,english grandma's sweater
